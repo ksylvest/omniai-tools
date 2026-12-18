@@ -39,3 +39,8 @@ RSpec/ScatteredSetup:
 
 RSpec/SubjectStub:
   Enabled: false
+
+# Fixture project files are not specs.
+RSpec/Output:
+  Exclude:
+    - "spec/fixtures/**/*"
